@@ -23,11 +23,11 @@ Este repositorio reúne los dos recursos que se pusieron a disposición de los d
 
 ## Cómo citar
 
-Sela, J. P. (2026). *Generador de casos con fricción cognitiva* [Prompt y aplicación web]. GitHub. [enlace a este repositorio]
+Sela, J. P. (2026). *Generador de casos con fricción cognitiva* [Prompt y aplicación web]. GitHub. https://github.com/selajp-jps/generador-casos-friccion-cognitiva
 
 ## Licencia
 
-[Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es): se puede copiar, redistribuir, adaptar y transformar con cualquier propósito, citando la autoría.
+[Creative Commons Atribución 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es): se puede copiar, redistribuir, adaptar y transformar con cualquier propósito, citando la autoría. Ver [LICENSE.md](LICENSE.md).
 
 ## Contacto
 
