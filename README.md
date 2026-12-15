@@ -15,7 +15,7 @@ Este repositorio reúne los dos recursos que se pusieron a disposición de los d
 
 ## La aplicación
 
-- **En uso:** https://generado-casos-unlu.vercel.app/ (el acceso es con una clave compartida, porque el costo del modelo de IA lo asume el autor; la clave se facilita a pedido).
+- **En uso:** https://generado-casos-unlu.vercel.app/ (el acceso, con una clave compartida, se reservó a los participantes del curso, porque el costo del modelo de IA lo asume el autor). Quien quiera usarla puede desplegar su propia copia con una clave propia de DeepSeek, siguiendo [`aplicacion/README.md`](aplicacion/README.md).
 - **Dónde están las directrices didácticas:** en [`aplicacion/lib/skillText.ts`](aplicacion/lib/skillText.ts) (filosofía, anclaje territorial y estructura de cada fase) y en [`aplicacion/lib/prompts.ts`](aplicacion/lib/prompts.ts) (los pedidos que recibe el modelo en cada paso). El control de calidad de las propuestas está en [`aplicacion/lib/qualityCheck.ts`](aplicacion/lib/qualityCheck.ts).
 - **Cómo funciona y cómo desplegarla:** ver [`aplicacion/README.md`](aplicacion/README.md).
 - **Cómo se desarrolló:** la aplicación fue construida por el autor, docente sin formación en programación, mediante *vibe coding* (indicaciones en lenguaje natural a un asistente de IA). El registro del proceso —el paso por modelos gratuitos que fallaban, el cambio a la API de DeepSeek, la reducción de 7 a 4 propuestas por pedido (septiembre de 2026) y los ajustes de tiempos— está en [`aplicacion/DESPLIEGUE.md`](aplicacion/DESPLIEGUE.md).
